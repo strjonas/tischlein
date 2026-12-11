@@ -1,3 +1,5 @@
+Not the current state. This is the simulation phase (Oct–Nov 2026). The robot has since been built and runs at TUM MakerSpace; that code lives in a private repo for now. Progress, clips and build log: jonasstrabel.com/projects/tischlein
+
 # Tischlein
 
 Tischlein is a low-cost assistive robotics project for people who spend much of the day in bed. The aim is to fetch food, drinks and small objects around the home. This repository contains CAD, MuJoCo simulations and a household task benchmark. Nothing has been built yet; all reported results are from simulation. The next step is a hardware prototype.
