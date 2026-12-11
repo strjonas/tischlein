@@ -1,4 +1,4 @@
-Not the current state. This is the simulation phase (Oct–Nov 2026). The robot has since been built and runs at TUM MakerSpace; that code lives in a private repo for now. Progress, clips and build log: jonasstrabel.com/projects/tischlein
+> Not the current state. This is the simulation phase (Oct–Nov 2026). The robot has since been built and runs at TUM MakerSpace; that code lives in a private repo for now. Progress, clips and build log: jonasstrabel.com/projects/tischlein
 
 # Tischlein
 
